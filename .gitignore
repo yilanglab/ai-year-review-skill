@@ -1,0 +1,17 @@
+# Only the public template and documentation belong here.
+*
+!.gitignore
+!README.md
+!SKILL.md
+!edition.md
+!assets/
+!assets/art.js
+!assets/charts.js
+!assets/index.html
+!assets/poster.js
+!assets/story.js
+!assets/style.css
+!scripts/
+!scripts/build.py
+!scripts/collect.py
+!scripts/finish.cjs
