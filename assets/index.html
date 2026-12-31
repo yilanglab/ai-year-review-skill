@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data: blob:; style-src 'unsafe-inline'; script-src 'unsafe-inline'; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<title>@@YEAR@@ 我的 AI 年度回顾</title>
+<style>@@CSS@@</style>
+</head>
+<body>
+<main id="book">
+<header><div class="wordmark"><svg class="logo" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.75"><ellipse cx="12" cy="7" rx="9.6" ry="4.3"/><path d="M2.4 7v5a9.6 4.3 0 0 0 19.2 0V7M2.4 12v5a9.6 4.3 0 0 0 19.2 0v-5"/></g></svg>@@NAME@@</div><div class="rail"><div id="meter"></div></div><span id="counter"></span></header>
+<div id="story" aria-label="我的 AI 年度回顾">
+@@PAGES@@
+</div>
+<footer><button id="prev" aria-label="上一屏" disabled><svg viewBox="0 0 24 24"><path d="M12 20V4M5 11l7-7 7 7"/></svg></button><span id="label" aria-live="polite">上滑翻页</span><button id="next" aria-label="下一屏"><svg viewBox="0 0 24 24"><path d="M12 4v16m-7-7 7 7 7-7"/></svg></button></footer>
+<dialog aria-label="保存年度海报" id="savebox"><img alt="可长按保存的脱敏年度海报" id="full"><p>长按图片保存，或下载高清 PNG。</p><div class="actions"><button class="pill light" id="close">关闭</button><a class="pill" id="get" download="AI-@@YEAR@@.png">下载图片</a></div></dialog>
+</main>
+<script>const DATA=@@DATA@@;
+@@JS@@</script>
+</body></html>
